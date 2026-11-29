@@ -1,0 +1,1 @@
+The Cafeteria Management and Ordering System is a C programming project designed to manage food orders in a cafeteria. It allows users to view food items, select items, enter quantities, and calculate the total bill.
